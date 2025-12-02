@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Multi-Modal Showcase",
+  "description": "An advanced web application demonstrating the versatile capabilities of the Gemini API, including video and image analysis, text and video generation, complex reasoning with thinking mode, and a low-latency chatbot.",
+  "requestFramePermissions": []
+}
